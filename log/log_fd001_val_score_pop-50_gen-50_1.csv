@@ -1,0 +1,1 @@
+idx,stop_epoch,window_length,n_filters,kernel_size,n_conv_layer,LSTM1_units,LSTM2_units,n_window,val_rmse,val_score,rmse_combined,score_combined,AIC,train_loss,mle_term,params_term,geno_list

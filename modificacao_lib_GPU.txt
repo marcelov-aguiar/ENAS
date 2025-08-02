@@ -1,0 +1,7 @@
+Requirement already satisfied: numpy in c:\users\marce\documents\0_python_env\venvenas\lib\site-packages (1.19.5)
+
+Alteração nas versões para funcionar GPU
+pip install numpy==1.21.6 matplotlib==3.4.3
+
+scikit-learn: 0.24.2
+tensorflow: 2.8.0
