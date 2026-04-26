@@ -105,11 +105,11 @@ test_FD, cols_sensors = network_launcher().preprocessing_main(csv_test_filename,
 # top_k_row = log_df.loc[log_df['val_ranking'] == idx + 1]
 window_length = 2 # int(top_k_row['window_length'])
 n_filters = 3 # int(top_k_row['n_filters'])
-kernel_size = 2 # int(top_k_row['kernel_size'])
+kernel_size = window_length # int(top_k_row['kernel_size'])
 n_conv_layer = 1 # int(top_k_row['n_conv_layer'])
 
-LSTM1_ref = 180 # int(top_k_row['LSTM1_units'] / top_k_row['n_window'])
-LSTM2_ref = 100 # int(top_k_row['LSTM2_units'] / top_k_row['n_window'])
+LSTM1_ref = 17 * 20 # int(top_k_row['LSTM1_units'] / top_k_row['n_window'])
+LSTM2_ref = 7 * 20 # int(top_k_row['LSTM2_units'] / top_k_row['n_window'])
 
 if csv_filename == 'train_FD001.csv':
     sequence_length = 30
